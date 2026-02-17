@@ -1,0 +1,93 @@
+{
+  "items": {
+    "h": {
+      "label": "Browser",
+      "command": "firefox",
+      "icon": "web-browser"
+    },
+    "j": {
+      "label": "Terminal",
+      "command": "kitty",
+      "icon": "utilities-terminal"
+    },
+    "k": {
+      "label": "Files",
+      "command": "dolphin",
+      "icon": "folder"
+    },
+    "l": {
+      "label": "Editor",
+      "command": "ghostty && nvim",
+      "icon": "text-editor"
+    },
+    "y": {
+      "label": "Media",
+      "command": "spotify",
+      "icon": "audio-x-generic",
+      "submenu": {
+        "h": {
+          "label": "Play/Pause",
+          "command": "playerctl play-pause",
+          "icon": "media-playback-start"
+        },
+        "j": {
+          "label": "Next",
+          "command": "playerctl next",
+          "icon": "media-skip-forward"
+        },
+        "k": {
+          "label": "Prev",
+          "command": "playerctl previous",
+          "icon": "media-skip-backward"
+        },
+        "l": {
+          "label": "Stop",
+          "command": "playerctl stop",
+          "icon": "media-playback-stop"
+        }
+      }
+    },
+    "u": {
+      "label": "Chat",
+      "command": "discord",
+      "icon": "emblem-shared"
+    },
+    "b": {
+      "label": "System",
+      "command": "gnome-control-center",
+      "icon": "preferences-system",
+      "submenu": {
+        "h": {
+          "label": "Display",
+          "command": "gnome-control-center display",
+          "icon": "video-display"
+        },
+        "j": {
+          "label": "Sound",
+          "command": "gnome-control-center sound",
+          "icon": "audio-speakers"
+        },
+        "k": {
+          "label": "Network",
+          "command": "gnome-control-center network",
+          "icon": "network-wireless"
+        },
+        "l": {
+          "label": "Power",
+          "command": "gnome-control-center power",
+          "icon": "battery"
+        }
+      }
+    },
+    "n": {
+      "label": "Notes",
+      "command": "obsidian",
+      "icon": "document-edit"
+    }
+  },
+  "appearance": {
+    "radius": 150,
+    "item_size": 80,
+    "opacity": 0.95
+  }
+}
