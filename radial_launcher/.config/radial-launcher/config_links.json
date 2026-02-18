@@ -1,0 +1,14 @@
+{
+  "terminal": "alacritty",
+  "items": {
+    "k": {"label": "t3.chat", "command": "firefox t3.chat", "icon": "web-browser"},
+    "h": {"label": "Supernote", "command": "firefox cloud.supernote.com", "icon": "web-browser"},
+    "j": {"label": "UPR", "command": "firefox online.upr.edu", "icon": "web-browser"},
+    "l": {"label": "Empty", "command": "", "icon": "empty"}
+  },
+  "appearance": {
+    "radius": 150,
+    "item_size": 80,
+    "opacity": 0.95
+  }
+}

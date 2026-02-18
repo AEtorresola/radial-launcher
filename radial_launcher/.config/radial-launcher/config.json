@@ -1,89 +1,14 @@
 {
+  "terminal": "alacritty",
   "items": {
-    "h": {
-      "label": "Browser",
-      "command": "firefox",
-      "icon": "web-browser"
-    },
-    "j": {
-      "label": "Terminal",
-      "command": "kitty",
-      "icon": "utilities-terminal"
-    },
-    "k": {
-      "label": "Files",
-      "command": "dolphin",
-      "icon": "folder"
-    },
-    "l": {
-      "label": "Editor",
-      "command": "ghostty && nvim",
-      "icon": "text-editor"
-    },
-    "y": {
-      "label": "Media",
-      "command": "spotify",
-      "icon": "audio-x-generic",
-      "submenu": {
-        "h": {
-          "label": "Play/Pause",
-          "command": "playerctl play-pause",
-          "icon": "media-playback-start"
-        },
-        "j": {
-          "label": "Next",
-          "command": "playerctl next",
-          "icon": "media-skip-forward"
-        },
-        "k": {
-          "label": "Prev",
-          "command": "playerctl previous",
-          "icon": "media-skip-backward"
-        },
-        "l": {
-          "label": "Stop",
-          "command": "playerctl stop",
-          "icon": "media-playback-stop"
-        }
-      }
-    },
-    "u": {
-      "label": "Chat",
-      "command": "discord",
-      "icon": "emblem-shared"
-    },
-    "b": {
-      "label": "System",
-      "command": "gnome-control-center",
-      "icon": "preferences-system",
-      "submenu": {
-        "h": {
-          "label": "Display",
-          "command": "gnome-control-center display",
-          "icon": "video-display"
-        },
-        "j": {
-          "label": "Sound",
-          "command": "gnome-control-center sound",
-          "icon": "audio-speakers"
-        },
-        "k": {
-          "label": "Network",
-          "command": "gnome-control-center network",
-          "icon": "network-wireless"
-        },
-        "l": {
-          "label": "Power",
-          "command": "gnome-control-center power",
-          "icon": "battery"
-        }
-      }
-    },
-    "n": {
-      "label": "Notes",
-      "command": "obsidian",
-      "icon": "document-edit"
-    }
+    "k": {"label": "Web Links", "command": "~/files/20_projects/computer_improvements/menus_galore/run_radial.sh --config ~/.config/radial-launcher/config_links.json", "icon": "web-browser"},
+    "j": {"label": "Obsidian", "command": "obsidian", "icon": "document-edit"},
+    "l": {"label": "Files", "command": "dolphin", "icon": "folder"},
+    "kl": {"label": "Classes", "command": "dolphin ~/files/30_classes/2025-2026/", "icon": "folder"},
+    "h": {"label": "Htop", "command": "htop", "icon": "utilities-terminal", "run_in_terminal": true},
+    "jl": {"label": "Projects", "command": "dolphin ~/files/20_projects/", "icon": "folder"},
+    "kh": {"label": "Terminal", "command": "", "icon": "utilities-terminal"},
+    "jh": {"label": "YT History", "command": "firefox --new-tab https://www.youtube.com/feed/history", "icon": "web-browser"}
   },
   "appearance": {
     "radius": 150,
